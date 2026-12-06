@@ -97,3 +97,17 @@ current terminal width; use `--max-description-width COLUMNS` to impose a
 narrower limit.
 
 See [`config.example.keymenu`](config.example.keymenu) for a ready-to-copy example.
+
+## Vim grammar
+
+This repository can be installed directly as a Neovim or Vim plugin for
+`.keymenu` filetype detection and syntax highlighting.
+
+### [lazy.nvim](https://github.com/folke/lazy.nvim)
+
+```lua
+{
+  "cetanu/keymenu-shell",
+  ft = "keymenu",
+}
+```
